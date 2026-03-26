@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hospital Management System</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="left-section">
+<h1>HealthCare Hospital</h1>
+<p>Advanced Hospital Management System</p>
+<p>Secure | Fast | Reliable</p>
+</div>
+
+<div class="login-card">
+
+<h2>Admin Login</h2>
+
+<form method="POST" action="/login">
+
+<input type="text" name="username" placeholder="Username" required>
+
+<input type="password" name="password" placeholder="Password" required>
+
+<button type="submit">Login</button>
+
+</form>
+
+<p class="bottom-text">Hospital Admin Portal</p>
+
+</div>
+
+</div>
+
+</body>
+</html>

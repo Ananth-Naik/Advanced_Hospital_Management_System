@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hospital Dashboard</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>HealthCare</h2>
+
+<ul>
+<li><a href="/dashboard">Dashboard</a></li>
+<li><a href="/patients">Patients</a></li>
+<li><a href="/doctors">Doctors</a></li>
+<li><a href="/appointments">Appointments</a></li>
+</ul>
+
+</div>
+
+<div class="main">
+
+<div class="topbar">
+<h1>Hospital Dashboard</h1>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Patients</h3>
+<p>Manage Patient Records</p>
+<a href="/patients">View</a>
+</div>
+
+<div class="card">
+<h3>Doctors</h3>
+<p>Manage Doctor Details</p>
+<a href="/doctors">View</a>
+</div>
+
+<div class="card">
+<h3>Appointments</h3>
+<p>Manage Bookings</p>
+<a href="/appointments">View</a>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

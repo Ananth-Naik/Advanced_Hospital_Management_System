@@ -1,0 +1,104 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+display:flex;
+background:#f5f6fa;
+}
+
+/* Sidebar */
+
+.sidebar{
+width:250px;
+height:100vh;
+background:#2c3e50;
+color:white;
+padding:20px;
+position:fixed;
+}
+
+.sidebar h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.sidebar ul{
+list-style:none;
+}
+
+.sidebar ul li{
+margin:20px 0;
+}
+
+.sidebar ul li a{
+color:white;
+text-decoration:none;
+font-size:18px;
+}
+
+/* Main */
+
+.main{
+margin-left:250px;
+width:100%;
+}
+
+.topbar{
+background:white;
+padding:20px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Form */
+
+.form-box{
+background:white;
+padding:20px;
+margin:20px;
+border-radius:10px;
+}
+
+.form-box input{
+padding:10px;
+margin:10px;
+}
+
+.form-box button{
+padding:10px 20px;
+background:#00b4d8;
+color:white;
+border:none;
+border-radius:5px;
+}
+
+/* Table */
+
+.table-box{
+margin:20px;
+background:white;
+padding:20px;
+border-radius:10px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+table, th, td{
+border:1px solid #ddd;
+}
+
+th, td{
+padding:12px;
+text-align:center;
+}
+
+th{
+background:#00b4d8;
+color:white;
+}

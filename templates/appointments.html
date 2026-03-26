@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Appointments</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='appointments.css') }}">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>HealthCare</h2>
+
+<ul>
+<li><a href="/dashboard">Dashboard</a></li>
+<li><a href="/patients">Patients</a></li>
+<li><a href="/doctors">Doctors</a></li>
+<li><a href="/appointments">Appointments</a></li>
+</ul>
+
+</div>
+
+<div class="main">
+
+<div class="topbar">
+<h2>Appointment Management</h2>
+</div>
+
+<div class="form-box">
+
+<h3>Book Appointment</h3>
+
+<form method="POST" action="/add_appointment">
+
+<input name="patient" placeholder="Patient Name" required>
+<input name="doctor" placeholder="Doctor Name" required>
+<input name="date" placeholder="Date" required>
+
+<button>Book Appointment</button>
+
+</form>
+
+</div>
+
+<div class="table-box">
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Patient</th>
+<th>Doctor</th>
+<th>Date</th>
+</tr>
+
+{% for a in appointments %}
+
+<tr>
+<td>{{a.id}}</td>
+<td>{{a.patient}}</td>
+<td>{{a.doctor}}</td>
+<td>{{a.date}}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>
